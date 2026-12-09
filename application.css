@@ -1,0 +1,99 @@
+* {
+    box-sizing:border-box;
+}
+body {
+    font-family:Arial;
+    text-align:center;
+    background-color:aliceblue;
+    padding:30px;  
+    background-image:url("images/jobimage.png");
+    background-size:cover;
+    background-repeat:no-repeat;
+    background-position:center;
+}
+h1 {
+    color:navy;
+}
+p {
+    color:dimgray;
+    font-size:18px;
+}
+.application-card {
+    background-color: white;
+    width:750px;
+    padding:25px;
+    margin:15px auto;
+    border-radius:15px;
+    box-shadow:0px 4px 10px lightgray;
+    display:flex;
+   align-items:center;
+    gap:30px;
+}
+.company-logo {
+    width:200px;
+    flex-shrink:0;
+    background-color: aliceblue;
+    border-radius:50%;
+    height:150px;
+}
+.company-logo img {
+    width:150px;
+    height:100px;
+    object-fit:contain;
+}
+.application-info {
+    flex:1;
+    text-align:left;
+}
+
+.application-info h2 {
+    color:navy; 
+    font-size:23px;
+}
+.application-info p {
+    color:black;
+    font-weight:bold;
+    font-size:16px;
+    border-bottom:1px solid lightgray;
+    text-align:left;
+    padding-left:10px;
+}
+.application-info p span {
+    color:dimgray;
+    font-weight:normal;
+    margin-left:25px;
+
+}
+.application-info p i {
+    color:navy;
+    background-color:lightblue;
+    border-radius:8px;
+    margin-right:15px;
+    padding:12px;
+}
+.application-info .applied {
+    color:blue;
+    background-color:lightblue;
+    padding:10px 20px;
+    border-radius:8px;
+}
+.application-info .review {
+    color:darkorange;
+    background-color:#FFF0D9;
+    padding:10px 20px;
+    border-radius:8px;
+}
+.application-info .shortlisted {
+    color:green;
+    background-color:lightgreen;
+    padding:10px 20px;
+    border-radius:8px;
+}
+a {
+    color:blue;
+    text-decoration:none;
+}
+a:hover {
+    color:navy;
+    text-decoration:underline;
+}

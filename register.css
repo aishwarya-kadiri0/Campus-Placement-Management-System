@@ -1,0 +1,49 @@
+* {
+    box-sizing:border-box;
+}
+body {
+    font-family:Arial;
+    background-image:url("images/registerimage.jpg");
+    background-size:cover;
+    background-repeat:no-repeat;
+    background-position:center;
+    text-align:center;
+    padding:40px;
+}
+h1 {
+    color:navy;
+}
+p {
+    color:dimgray;
+    font-size:18px;
+}
+form {
+    background-color: white;
+    border-radius:10px;
+    width:400px;
+    margin:30px auto;
+    padding:25px;
+}
+label {
+    color:navy;
+    display:block;
+    text-align:left;
+}
+input, select {
+    width:100%;
+    border:1px solid gray;
+    border-radius:5px;
+    padding:10px;
+    margin-bottom:10px;
+}
+button {
+    background-color:blue;
+    color:white;
+    padding:10px 25px;
+    border:none;
+    border-radius:5px;
+    cursor:pointer;
+}
+button:hover {
+    background-color:navy;
+}

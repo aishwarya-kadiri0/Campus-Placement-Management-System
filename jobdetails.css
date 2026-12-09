@@ -1,0 +1,94 @@
+* {
+box-sizing: border-box;
+}
+
+body {
+background-color:aliceblue;
+font-family: Arial;
+text-align: center;
+padding: 30px;
+background-image:url("images/jobimage.png");
+background-size:cover;
+background-repeat:no-repeat;
+background-position:center;
+}
+h1 {
+    color:navy;
+    font-size:40px;
+}
+.job-card {
+    background-color:white;
+    width:600px;
+    border-radius:15px;
+    box-shadow:0px 4px 15px lightgray;
+    text-align:left;
+    padding:35px;
+    margin:20px auto;
+}
+.job-card h2 {
+    color:navy;
+    font-size:28px;
+}
+.job-card p {
+    color:black;
+    font-size:18px;
+    padding:10px 5px;
+    border-bottom:1px solid lightgray;
+    font-weight:bold;
+}
+.job-description {
+    background-color:aliceblue;
+    border-radius:10px;
+    padding:10px;
+    margin:20px auto;
+}
+.job-description h3 {
+    color:navy;
+    font-size:25px;
+    border-bottom:1px solid lightgray;
+}
+.job-description p {
+    color:dimgray;
+    font-size:18px;
+    line-height:1.8;
+    border:none;
+
+}
+.job-card p span {
+    color:dimgray;
+    margin-left:10px;
+    font-weight:normal;
+
+}
+button {
+    background-color:navy;
+    color:white;
+    border-radius:5px;
+    padding:10px 20px;
+    cursor:pointer;
+    margin:20px;
+}
+button:hover {
+    background-color:blue;
+}
+
+a {
+    color:blue;
+    text-decoration:none;
+}
+a:hover {
+    text-decoration:underline;
+}
+.company-logo {
+    width:250px;
+    height:160px;
+    object-fit:contain;
+    margin-bottom:10px;
+}
+.job-card i {
+    color:navy;
+    margin-right:8px;
+}
+button i {
+    color: white !important;
+}
